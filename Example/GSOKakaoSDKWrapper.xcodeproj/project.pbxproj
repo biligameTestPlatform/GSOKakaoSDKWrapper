@@ -175,7 +175,7 @@
 			);
 			inputPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-GSOKakaoSDKWrapper_Tests/Pods-GSOKakaoSDKWrapper_Tests-frameworks.sh",
-				"${BUILT_PRODUCTS_DIR}/GSOKakaoSDKWrapper/GSOKakaoSDKWrapper.framework",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/GSOKakaoSDKWrapper/GSOKakaoSDKWrapper.framework/GSOKakaoSDKWrapper",
 			);
 			name = "[CP] Embed Pods Frameworks";
 			outputPaths = (

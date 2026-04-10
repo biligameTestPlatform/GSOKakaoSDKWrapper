@@ -1,0 +1,29 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.3 (swiftlang-6.3.0.123.5 clang-2100.0.123.102)
+// swift-module-flags: -target x86_64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 6 -O -enable-experimental-feature DebugDescriptionMacro -module-name GSOKakaoSDKWrapper -package-name wrapperpackage
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3
+import Foundation
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_inheritsConvenienceInitializers @objc public class GSOKakaoSDKBridge : ObjectiveC.NSObject {
+  @objc public static func initializeWithAppKey(_ appKey: Swift.String)
+  @objc public static func isKakaoTalkLoginAvailable() -> Swift.Bool
+  @objc public static func isKakaoTalkLoginURL(_ url: Foundation.URL) -> Swift.Bool
+  @_Concurrency.MainActor @objc public static func handleOpenUrl(_ url: Foundation.URL, options: [UIKit.UIApplication.OpenURLOptionsKey : Any] = [:]) -> Swift.Bool
+  @objc public static func loginWithKakaoTalk(channelPublicIds: [Swift.String]?, serviceTerms: [Swift.String]?, completion: @escaping (_ accessToken: Swift.String?, _ error: (any Swift.Error)?) -> Swift.Void)
+  @objc public static func loginWithKakaoAccount(completion: @escaping (_ accessToken: Swift.String?, _ error: (any Swift.Error)?) -> Swift.Void)
+  @available(iOS 13.0, *)
+  @objc public static func isKakaoTalkSharingAvailable() -> Swift.Bool
+  @objc public static func isKakaoTalkSharingURL(_ url: Foundation.URL) -> Swift.Bool
+  @objc public static func uploadImage(_ image: UIKit.UIImage, completion: @escaping (_ imageUrl: Swift.String?, _ error: (any Swift.Error)?) -> Swift.Void)
+  @objc public static func scrapImage(imageUrl: Swift.String, completion: @escaping (_ imageUrl: Swift.String?, _ error: (any Swift.Error)?) -> Swift.Void)
+  @objc public static func shareImageToKakaoTalk(imageUrl: Swift.String, title: Swift.String, description: Swift.String?, buttonTitle: Swift.String?, linkUrl: Swift.String?, completion: @escaping (_ sharingUrl: Swift.String?, _ error: (any Swift.Error)?) -> Swift.Void)
+  @objc public static func makeWebShareUrl(imageUrl: Swift.String, title: Swift.String, description: Swift.String?, buttonTitle: Swift.String?, linkUrl: Swift.String?) -> Swift.String?
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_cdecl("GSOKakaoSDKWrapperForceLink")
+@inline(never) public func GSOKakaoSDKWrapperForceLink()

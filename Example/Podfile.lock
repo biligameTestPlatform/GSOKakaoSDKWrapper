@@ -2,15 +2,15 @@ PODS:
   - GSOKakaoSDKWrapper (0.1.0)
 
 DEPENDENCIES:
-  - GSOKakaoSDKWrapper (from `../`)
+  - GSOKakaoSDKWrapper
 
-EXTERNAL SOURCES:
-  GSOKakaoSDKWrapper:
-    :path: "../"
+SPEC REPOS:
+  trunk:
+    - GSOKakaoSDKWrapper
 
 SPEC CHECKSUMS:
-  GSOKakaoSDKWrapper: d817c0fed968fb2332abe7b7273eae6d6a9842a0
+  GSOKakaoSDKWrapper: ce707132e7a30c4434e5d68ccbebe98a32433f1c
 
-PODFILE CHECKSUM: 018176dbd6f993fa456330c59e4987359b70740a
+PODFILE CHECKSUM: 674912e87ea59170f2d81cd32fde59f01a6c4e17
 
 COCOAPODS: 1.16.2

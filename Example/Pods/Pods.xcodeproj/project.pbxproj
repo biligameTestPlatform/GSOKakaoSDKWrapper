@@ -6,18 +6,27 @@
 	objectVersion = 46;
 	objects = {
 
+/* Begin PBXAggregateTarget section */
+		8F5B4857CB8657B0C99C6AE98115EFB7 /* GSOKakaoSDKWrapper */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = A5CEAB30C8049BFEACD7E4572608DB98 /* Build configuration list for PBXAggregateTarget "GSOKakaoSDKWrapper" */;
+			buildPhases = (
+				0CA762EC76F9961932B17ADFD0E1100C /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+			);
+			name = GSOKakaoSDKWrapper;
+		};
+/* End PBXAggregateTarget section */
+
 /* Begin PBXBuildFile section */
 		0210BF3719ED87FE2EC53B7B92D0E1AB /* Pods-GSOKakaoSDKWrapper_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = A54C1FB964789D82B4712BC3CD00597D /* Pods-GSOKakaoSDKWrapper_Tests-dummy.m */; };
 		0BFB9DB856B0D7457B121DAA74CAD2A4 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
-		3B8343E55852C76A5C613C7E4F6B67D0 /* GSOKakaoSDKWrapper-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 4180C90575BCACA00EED9790F401EE34 /* GSOKakaoSDKWrapper-dummy.m */; };
-		4C824CA707AD04DF4BDBEBDA06D2565C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
 		A5CBC215C9326B8C20E545423CF6FB96 /* Pods-GSOKakaoSDKWrapper_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = A2F3794523334C1102FA4DF84A31FD46 /* Pods-GSOKakaoSDKWrapper_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		C09766FF303099CABEA47EB5B848C7D0 /* ReplaceMe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 545FAE76A7AFCCF482FE84D261FF413A /* ReplaceMe.swift */; };
-		D40B46C376056DE240F3CC96552D2579 /* GSOKakaoSDKWrapper-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = C94AFC5A19883E6309C259FD199FCCD5 /* GSOKakaoSDKWrapper-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		43EE2EAE923F592509586C8077F0E8A1 /* PBXContainerItemProxy */ = {
+		167BB7FE1B57FDB77CE0C14F3C3D6078 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
@@ -27,41 +36,25 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		0B01D5F23CC73D4B414FE427AC805EAC /* GSOKakaoSDKWrapper.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = GSOKakaoSDKWrapper.xcframework; path = GSOKakaoSDKWrapper/Vendor/GSOKakaoSDKWrapper.xcframework; sourceTree = "<group>"; };
 		1DD470A98C71733103ADA99123356F2B /* Pods-GSOKakaoSDKWrapper_Tests-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-GSOKakaoSDKWrapper_Tests-frameworks.sh"; sourceTree = "<group>"; };
-		266BE23A8CC679891D4D51E7DF496235 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
 		29FC9949ED797831C0BF4E2955DEF3EB /* Pods-GSOKakaoSDKWrapper_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GSOKakaoSDKWrapper_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
 		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		3DC68CFEA7B7C84FBCC7DD9AC763B4B8 /* GSOKakaoSDKWrapper-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GSOKakaoSDKWrapper-prefix.pch"; sourceTree = "<group>"; };
-		4180C90575BCACA00EED9790F401EE34 /* GSOKakaoSDKWrapper-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "GSOKakaoSDKWrapper-dummy.m"; sourceTree = "<group>"; };
-		424FB6C97D088F5C79DA177174E3B723 /* GSOKakaoSDKWrapper.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = GSOKakaoSDKWrapper.modulemap; sourceTree = "<group>"; };
-		4290AB09A446F911F3A99A6FF07B464D /* GSOKakaoSDKWrapper */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = GSOKakaoSDKWrapper; path = GSOKakaoSDKWrapper.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		4A4C065935AA71C382A7555314AA6345 /* Pods-GSOKakaoSDKWrapper_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GSOKakaoSDKWrapper_Tests.modulemap"; sourceTree = "<group>"; };
-		4C867A464D9AFAD0B8B3BA4698728018 /* GSOKakaoSDKWrapper.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GSOKakaoSDKWrapper.debug.xcconfig; sourceTree = "<group>"; };
-		545FAE76A7AFCCF482FE84D261FF413A /* ReplaceMe.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ReplaceMe.swift; path = GSOKakaoSDKWrapper/Classes/ReplaceMe.swift; sourceTree = "<group>"; };
-		56BCE44C4F2ADF85B1A77F85C916AED4 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		5876E22050A7F0B996D99ABA1B5E6144 /* GSOKakaoSDKWrapper-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "GSOKakaoSDKWrapper-xcframeworks.sh"; sourceTree = "<group>"; };
 		8450B3F574888072F901B8E083BA9993 /* Pods-GSOKakaoSDKWrapper_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GSOKakaoSDKWrapper_Tests-Info.plist"; sourceTree = "<group>"; };
-		871E440054E2CCDCDE06E4779519D494 /* GSOKakaoSDKWrapper.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GSOKakaoSDKWrapper.release.xcconfig; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		A09929E2FBFB7E08584F8C89C5693985 /* Pods-GSOKakaoSDKWrapper_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GSOKakaoSDKWrapper_Tests"; path = Pods_GSOKakaoSDKWrapper_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		A2F3794523334C1102FA4DF84A31FD46 /* Pods-GSOKakaoSDKWrapper_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GSOKakaoSDKWrapper_Tests-umbrella.h"; sourceTree = "<group>"; };
 		A54C1FB964789D82B4712BC3CD00597D /* Pods-GSOKakaoSDKWrapper_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GSOKakaoSDKWrapper_Tests-dummy.m"; sourceTree = "<group>"; };
-		C94AFC5A19883E6309C259FD199FCCD5 /* GSOKakaoSDKWrapper-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GSOKakaoSDKWrapper-umbrella.h"; sourceTree = "<group>"; };
-		E327710D58E29E87BBBD1A97CFDDB0B1 /* GSOKakaoSDKWrapper-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "GSOKakaoSDKWrapper-Info.plist"; sourceTree = "<group>"; };
+		C57E4416A57C82BD5CBB00298757A82B /* GSOKakaoSDKWrapper.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GSOKakaoSDKWrapper.debug.xcconfig; sourceTree = "<group>"; };
 		E3C0B523136D6EA7623A767BF05D8031 /* Pods-GSOKakaoSDKWrapper_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GSOKakaoSDKWrapper_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
-		E6E25D9F6DEDDE2FE72EC24D2640D195 /* GSOKakaoSDKWrapper.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = GSOKakaoSDKWrapper.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		ED1B29830A145672BDE09C4CB57D78FF /* Pods-GSOKakaoSDKWrapper_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GSOKakaoSDKWrapper_Tests.release.xcconfig"; sourceTree = "<group>"; };
 		EDEDD1269491F52E597BE5D2A80766FC /* Pods-GSOKakaoSDKWrapper_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GSOKakaoSDKWrapper_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		F4CFA15D9246629ECCD0FCB96036954C /* GSOKakaoSDKWrapper.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GSOKakaoSDKWrapper.release.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		A2412057F175A0BE463F3F1D2EB328A9 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				4C824CA707AD04DF4BDBEBDA06D2565C /* Foundation.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		B477921C136851C8E16E40687D16176E /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -73,32 +66,33 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		289BD708484B8C33DCE21E83E6CD7050 /* Development Pods */ = {
+		11696CDC45E3CD7734D8BDBA81DE4A72 /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				6C0B57365582D909B922B14D4E81E5C5 /* GSOKakaoSDKWrapper */,
+				5876E22050A7F0B996D99ABA1B5E6144 /* GSOKakaoSDKWrapper-xcframeworks.sh */,
+				C57E4416A57C82BD5CBB00298757A82B /* GSOKakaoSDKWrapper.debug.xcconfig */,
+				F4CFA15D9246629ECCD0FCB96036954C /* GSOKakaoSDKWrapper.release.xcconfig */,
 			);
-			name = "Development Pods";
+			name = "Support Files";
+			path = "../Target Support Files/GSOKakaoSDKWrapper";
 			sourceTree = "<group>";
 		};
-		2AF98E6FFDD835A7F31FA885B9EA0D8C /* Products */ = {
+		26F2F7DF42735477A96A5A2A514B3B6E /* GSOKakaoSDKWrapper */ = {
 			isa = PBXGroup;
 			children = (
-				4290AB09A446F911F3A99A6FF07B464D /* GSOKakaoSDKWrapper */,
-				A09929E2FBFB7E08584F8C89C5693985 /* Pods-GSOKakaoSDKWrapper_Tests */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		6C0B57365582D909B922B14D4E81E5C5 /* GSOKakaoSDKWrapper */ = {
-			isa = PBXGroup;
-			children = (
-				545FAE76A7AFCCF482FE84D261FF413A /* ReplaceMe.swift */,
-				FDF3DF898394A1AD75C4D8BAFEAC6CF3 /* Pod */,
-				B105B8803953998312AFB55A5A1A8099 /* Support Files */,
+				FE5FE47648BD31424B2103CB0584C29C /* Frameworks */,
+				11696CDC45E3CD7734D8BDBA81DE4A72 /* Support Files */,
 			);
 			name = GSOKakaoSDKWrapper;
-			path = ../..;
+			path = GSOKakaoSDKWrapper;
+			sourceTree = "<group>";
+		};
+		403087406AC97E444B8A4B8D23B54D42 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				26F2F7DF42735477A96A5A2A514B3B6E /* GSOKakaoSDKWrapper */,
+			);
+			name = Pods;
 			sourceTree = "<group>";
 		};
 		9B08E59D36DF7B24A4D9CEB1C953B046 /* Targets Support Files */ = {
@@ -109,28 +103,21 @@
 			name = "Targets Support Files";
 			sourceTree = "<group>";
 		};
-		B105B8803953998312AFB55A5A1A8099 /* Support Files */ = {
+		C25B898AAD308F6C4AAB7344F4B8436C /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				424FB6C97D088F5C79DA177174E3B723 /* GSOKakaoSDKWrapper.modulemap */,
-				4180C90575BCACA00EED9790F401EE34 /* GSOKakaoSDKWrapper-dummy.m */,
-				E327710D58E29E87BBBD1A97CFDDB0B1 /* GSOKakaoSDKWrapper-Info.plist */,
-				3DC68CFEA7B7C84FBCC7DD9AC763B4B8 /* GSOKakaoSDKWrapper-prefix.pch */,
-				C94AFC5A19883E6309C259FD199FCCD5 /* GSOKakaoSDKWrapper-umbrella.h */,
-				4C867A464D9AFAD0B8B3BA4698728018 /* GSOKakaoSDKWrapper.debug.xcconfig */,
-				871E440054E2CCDCDE06E4779519D494 /* GSOKakaoSDKWrapper.release.xcconfig */,
+				A09929E2FBFB7E08584F8C89C5693985 /* Pods-GSOKakaoSDKWrapper_Tests */,
 			);
-			name = "Support Files";
-			path = "Example/Pods/Target Support Files/GSOKakaoSDKWrapper";
+			name = Products;
 			sourceTree = "<group>";
 		};
 		CF1408CF629C7361332E53B88F7BD30C = {
 			isa = PBXGroup;
 			children = (
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
-				289BD708484B8C33DCE21E83E6CD7050 /* Development Pods */,
 				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
-				2AF98E6FFDD835A7F31FA885B9EA0D8C /* Products */,
+				403087406AC97E444B8A4B8D23B54D42 /* Pods */,
+				C25B898AAD308F6C4AAB7344F4B8436C /* Products */,
 				9B08E59D36DF7B24A4D9CEB1C953B046 /* Targets Support Files */,
 			);
 			sourceTree = "<group>";
@@ -168,14 +155,12 @@
 			name = iOS;
 			sourceTree = "<group>";
 		};
-		FDF3DF898394A1AD75C4D8BAFEAC6CF3 /* Pod */ = {
+		FE5FE47648BD31424B2103CB0584C29C /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				E6E25D9F6DEDDE2FE72EC24D2640D195 /* GSOKakaoSDKWrapper.podspec */,
-				266BE23A8CC679891D4D51E7DF496235 /* LICENSE */,
-				56BCE44C4F2ADF85B1A77F85C916AED4 /* README.md */,
+				0B01D5F23CC73D4B414FE427AC805EAC /* GSOKakaoSDKWrapper.xcframework */,
 			);
-			name = Pod;
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -189,35 +174,9 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		8B4995D21068E4969DFAEBDA912538F8 /* Headers */ = {
-			isa = PBXHeadersBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				D40B46C376056DE240F3CC96552D2579 /* GSOKakaoSDKWrapper-umbrella.h in Headers */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
-		8F5B4857CB8657B0C99C6AE98115EFB7 /* GSOKakaoSDKWrapper */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = FF7E52FBE6ED51561BFC5E493C38F934 /* Build configuration list for PBXNativeTarget "GSOKakaoSDKWrapper" */;
-			buildPhases = (
-				8B4995D21068E4969DFAEBDA912538F8 /* Headers */,
-				8408B66D53EA56049AA551A02B705570 /* Sources */,
-				A2412057F175A0BE463F3F1D2EB328A9 /* Frameworks */,
-				3EF78BE390B2EFBF2C34708F0D2AC404 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = GSOKakaoSDKWrapper;
-			productName = GSOKakaoSDKWrapper;
-			productReference = 4290AB09A446F911F3A99A6FF07B464D /* GSOKakaoSDKWrapper */;
-			productType = "com.apple.product-type.framework";
-		};
 		DE933048D387757D6A74E7D2728E34E9 /* Pods-GSOKakaoSDKWrapper_Tests */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 76B191357965C9D42DB0D6283CAB4646 /* Build configuration list for PBXNativeTarget "Pods-GSOKakaoSDKWrapper_Tests" */;
@@ -230,7 +189,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				AF228128434E1F8BA0E1213685A73CD6 /* PBXTargetDependency */,
+				421357FD3C5A577ED08A366949F258ED /* PBXTargetDependency */,
 			);
 			name = "Pods-GSOKakaoSDKWrapper_Tests";
 			productName = Pods_GSOKakaoSDKWrapper_Tests;
@@ -257,7 +216,7 @@
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
 			minimizedProjectReferenceProxies = 0;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 2AF98E6FFDD835A7F31FA885B9EA0D8C /* Products */;
+			productRefGroup = C25B898AAD308F6C4AAB7344F4B8436C /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -268,13 +227,6 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		3EF78BE390B2EFBF2C34708F0D2AC404 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		CA19DD2ABB19CE499C080990F7C9A716 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -284,16 +236,28 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXSourcesBuildPhase section */
-		8408B66D53EA56049AA551A02B705570 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
+/* Begin PBXShellScriptBuildPhase section */
+		0CA762EC76F9961932B17ADFD0E1100C /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3B8343E55852C76A5C613C7E4F6B67D0 /* GSOKakaoSDKWrapper-dummy.m in Sources */,
-				C09766FF303099CABEA47EB5B848C7D0 /* ReplaceMe.swift in Sources */,
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/GSOKakaoSDKWrapper/GSOKakaoSDKWrapper-xcframeworks.sh",
+				"${PODS_ROOT}/GSOKakaoSDKWrapper/GSOKakaoSDKWrapper/Vendor/GSOKakaoSDKWrapper.xcframework",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputPaths = (
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/GSOKakaoSDKWrapper/GSOKakaoSDKWrapper.framework",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/GSOKakaoSDKWrapper/GSOKakaoSDKWrapper-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
 		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
 		A258FE27071A6356F955CD27FD0739F7 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -305,11 +269,11 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		AF228128434E1F8BA0E1213685A73CD6 /* PBXTargetDependency */ = {
+		421357FD3C5A577ED08A366949F258ED /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = GSOKakaoSDKWrapper;
 			target = 8F5B4857CB8657B0C99C6AE98115EFB7 /* GSOKakaoSDKWrapper */;
-			targetProxy = 43EE2EAE923F592509586C8077F0E8A1 /* PBXContainerItemProxy */;
+			targetProxy = 167BB7FE1B57FDB77CE0C14F3C3D6078 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -350,40 +314,20 @@
 			};
 			name = Debug;
 		};
-		62333DFAA289AAF17809F5C43FD3B8D7 /* Release */ = {
+		902966F47F45388399B8346B213286BC /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 871E440054E2CCDCDE06E4779519D494 /* GSOKakaoSDKWrapper.release.xcconfig */;
+			baseConfigurationReference = F4CFA15D9246629ECCD0FCB96036954C /* GSOKakaoSDKWrapper.release.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/GSOKakaoSDKWrapper/GSOKakaoSDKWrapper-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/GSOKakaoSDKWrapper/GSOKakaoSDKWrapper-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/GSOKakaoSDKWrapper/GSOKakaoSDKWrapper.modulemap";
-				PRODUCT_MODULE_NAME = GSOKakaoSDKWrapper;
-				PRODUCT_NAME = GSOKakaoSDKWrapper;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 4.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
 			};
 			name = Release;
 		};
@@ -515,39 +459,19 @@
 			};
 			name = Release;
 		};
-		A632E4EC08AB5EDF8E2BFA1B9CD8E72F /* Debug */ = {
+		C2779FEB8AD13609E58B801301D05731 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 4C867A464D9AFAD0B8B3BA4698728018 /* GSOKakaoSDKWrapper.debug.xcconfig */;
+			baseConfigurationReference = C57E4416A57C82BD5CBB00298757A82B /* GSOKakaoSDKWrapper.debug.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/GSOKakaoSDKWrapper/GSOKakaoSDKWrapper-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/GSOKakaoSDKWrapper/GSOKakaoSDKWrapper-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/GSOKakaoSDKWrapper/GSOKakaoSDKWrapper.modulemap";
-				PRODUCT_MODULE_NAME = GSOKakaoSDKWrapper;
-				PRODUCT_NAME = GSOKakaoSDKWrapper;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 4.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
 			};
 			name = Debug;
 		};
@@ -609,11 +533,11 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		FF7E52FBE6ED51561BFC5E493C38F934 /* Build configuration list for PBXNativeTarget "GSOKakaoSDKWrapper" */ = {
+		A5CEAB30C8049BFEACD7E4572608DB98 /* Build configuration list for PBXAggregateTarget "GSOKakaoSDKWrapper" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A632E4EC08AB5EDF8E2BFA1B9CD8E72F /* Debug */,
-				62333DFAA289AAF17809F5C43FD3B8D7 /* Release */,
+				C2779FEB8AD13609E58B801301D05731 /* Debug */,
+				902966F47F45388399B8346B213286BC /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
