@@ -1,0 +1,16 @@
+PODS:
+  - GSOKakaoSDKWrapper (0.1.0)
+
+DEPENDENCIES:
+  - GSOKakaoSDKWrapper (from `../`)
+
+EXTERNAL SOURCES:
+  GSOKakaoSDKWrapper:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  GSOKakaoSDKWrapper: d817c0fed968fb2332abe7b7273eae6d6a9842a0
+
+PODFILE CHECKSUM: 018176dbd6f993fa456330c59e4987359b70740a
+
+COCOAPODS: 1.16.2

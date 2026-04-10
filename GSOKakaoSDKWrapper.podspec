@@ -21,14 +21,14 @@ Pod::Spec.new do |s|
 TODO: Add long description of the pod here.
                        DESC
 
-  s.homepage         = 'https://github.com/Jocer/GSOKakaoSDKWrapper'
+  s.homepage         = 'https://github.com/biligameTestPlatform/GSOKakaoSDKWrapper'
   # s.screenshots     = 'www.example.com/screenshots_1', 'www.example.com/screenshots_2'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
   s.author           = { 'Jocer' => 'pjocer@outlook.com' }
-  s.source           = { :git => 'https://github.com/Jocer/GSOKakaoSDKWrapper.git', :tag => s.version.to_s }
+  s.source           = { :git => 'git@github.com:biligameTestPlatform/GSOKakaoSDKWrapper.git', :tag => s.version.to_s }
   # s.social_media_url = 'https://twitter.com/<TWITTER_USERNAME>'
 
-  s.ios.deployment_target = '10.0'
+  s.ios.deployment_target = '15.0'
 
   s.source_files = 'GSOKakaoSDKWrapper/Classes/**/*'
   

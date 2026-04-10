@@ -1,0 +1,4 @@
+module GSOKakaoSDKWrapper {
+header "GSOKakaoSDKWrapper-Swift.h"
+export *
+}

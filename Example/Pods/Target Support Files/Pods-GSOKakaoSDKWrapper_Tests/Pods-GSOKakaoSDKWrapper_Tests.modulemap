@@ -1,0 +1,6 @@
+framework module Pods_GSOKakaoSDKWrapper_Tests {
+  umbrella header "Pods-GSOKakaoSDKWrapper_Tests-umbrella.h"
+
+  export *
+  module * { export * }
+}

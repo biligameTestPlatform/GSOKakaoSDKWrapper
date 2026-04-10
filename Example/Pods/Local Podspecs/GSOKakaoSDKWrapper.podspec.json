@@ -1,0 +1,22 @@
+{
+  "name": "GSOKakaoSDKWrapper",
+  "version": "0.1.0",
+  "summary": "A short description of GSOKakaoSDKWrapper.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/biligameTestPlatform/GSOKakaoSDKWrapper",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Jocer": "pjocer@outlook.com"
+  },
+  "source": {
+    "git": "git@github.com:biligameTestPlatform/GSOKakaoSDKWrapper.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source_files": "GSOKakaoSDKWrapper/Classes/**/*"
+}
