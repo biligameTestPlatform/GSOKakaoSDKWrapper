@@ -1,0 +1,6 @@
+use_frameworks!
+target 'GSOKakaoSDKWrapper_Tests' do
+  pod 'GSOKakaoSDKWrapper', :path => '../'
+  
+  
+end
